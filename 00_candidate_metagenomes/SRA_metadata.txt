@@ -1,0 +1,162 @@
+Origin	Bioproject	Run	geo_loc_name	HOST	Instrument	isolation_source	Sample Name	sample_type	Other
+Cattle	PRJNA298260	SRR3067133	Canada:Alberta	Bos taurus	Ion Torrent Proton	Canadian ranch pasture in Alberta	feces_ranch_A	Feces	
+Cattle	PRJNA298261	SRR3067134	Canada:Alberta	Bos taurus	Ion Torrent Proton	Canadian ranch pasture in Alberta	feces_ranch_B	Feces	
+Cattle	PRJNA298262	SRR3067140	Canada:Alberta	Bos taurus	Ion Torrent Proton	Canadian feedlot pen floor in Alberta	feces_Canadian_feedlot_A	Feces	
+Cattle	PRJNA298263	SRR3067147	Canada:Alberta	Bos taurus	Ion Torrent Proton	Canadian feedlot pen floor in Alberta	feces_Canadian_feedlot_B	Feces	
+Chicken	PRJNA666163	SRR12730735	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	Con_noVac	
+Chicken	PRJNA666163	SRR12730736	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	Con_noVac	
+Chicken	PRJNA666163	SRR12730737	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	con_vac	
+Chicken	PRJNA666163	SRR12730738	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	Con_noVac	
+Chicken	PRJNA666163	SRR12730739	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	CP+BP_1_Vac	
+Chicken	PRJNA666163	SRR12730740	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	CP+BP_1_Vac	
+Chicken	PRJNA666163	SRR12730741	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	CP+BP_1_Vac	
+Chicken	PRJNA666163	SRR12730742	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	CP+BP_1_Vac	
+Chicken	PRJNA666163	SRR12730743	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	BBP1_Vac	
+Chicken	PRJNA666163	SRR12730744	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	BBP1_Vac	
+Chicken	PRJNA666163	SRR12730745	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	BBP1_Vac	
+Chicken	PRJNA666163	SRR12730746	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	BBP1_Vac	
+Chicken	PRJNA666163	SRR12730747	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	CP1_Vac	
+Chicken	PRJNA666163	SRR12730748	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	CP1_Vac	
+Chicken	PRJNA666163	SRR12730749	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	con_vac	
+Chicken	PRJNA666163	SRR12730750	Canada: Quebec	Gallus gallus	ILLUMINA	cecum	SRP285647	con_vac	
+Chicken	PRJNA723631	SRR14301298	Canada	Radish	NextSeq 500	agricultural soil	Sample31483		
+Chicken	PRJNA723631	SRR14301299	Canada	Radish	NextSeq 500	agricultural soil	Sample31482		
+Chicken	PRJNA723631	SRR14301300	Canada	Radish	NextSeq 500	agricultural soil	Sample31488		
+Chicken	PRJNA723631	SRR14301301	Canada	Radish	NextSeq 500	agricultural soil	Sample31487		
+Chicken	PRJNA723631	SRR14301302	Canada	Radish	NextSeq 500	agricultural soil	Sample31481		
+Chicken	PRJNA723631	SRR14301303	Canada	Radish	NextSeq 500	agricultural soil	Sample31480		
+Chicken	PRJNA723631	SRR14301304	Canada	Radish	NextSeq 500	agricultural soil	Sample31479		
+Chicken	PRJNA723631	SRR14301305	Canada	Radish	NextSeq 500	agricultural soil	Sample31478		
+Chicken	PRJNA723631	SRR14301306	Canada	Radish	NextSeq 500	agricultural soil	Sample31492		
+Chicken	PRJNA723631	SRR14301307	Canada	Radish	NextSeq 500	agricultural soil	Sample31491		
+Chicken	PRJNA723631	SRR14301308	Canada	Radish	NextSeq 500	agricultural soil	Sample31490		
+Chicken	PRJNA723631	SRR14301309	Canada	Chicken	NextSeq 500	Chicken Farm	Sample30044		
+Chicken	PRJNA723631	SRR14301310	Canada	Chicken	NextSeq 500	Chicken Farm	Sample30043		
+Chicken	PRJNA723631	SRR14301311	Canada	Chicken	NextSeq 500	Chicken Farm	Sample30042		
+Chicken	PRJNA723631	SRR14301312	Canada	Chicken	NextSeq 500	Chicken Farm	Sample29957		
+Chicken	PRJNA723631	SRR14301313	Canada	Chicken	NextSeq 500	Chicken Farm	Sample29956		
+Chicken	PRJNA723631	SRR14301314	Canada	Chicken	NextSeq 500	Chicken Farm	Sample29953		
+Chicken	PRJNA723631	SRR14301315	Canada	Radish	NextSeq 500	agricultural soil	Sample31477		
+Chicken	PRJNA723631	SRR14301316	Canada	Radish	NextSeq 500	agricultural soil	Sample31489		
+Chicken	PRJNA723631	SRR14301317	Canada	Radish	NextSeq 500	agricultural soil	Sample31476		
+Chicken	PRJNA723631	SRR14301318	Canada	Radish	NextSeq 500	agricultural soil	Sample31475		
+Chicken	PRJNA723631	SRR14301319	Canada	Radish	NextSeq 500	agricultural soil	Sample31495		
+Chicken	PRJNA723631	SRR14301320	Canada	Radish	NextSeq 500	agricultural soil	Sample31494		
+Chicken	PRJNA723631	SRR14301321	Canada	Radish	NextSeq 500	agricultural soil	Sample 31493		
+Chicken	PRJNA723631	SRR14301322	Canada	Radish	NextSeq 500	agricultural soil	Sample31486		
+Chicken	PRJNA723631	SRR14301323	Canada	Radish	NextSeq 500	agricultural soil	Sample31485		
+Chicken	PRJNA723631	SRR14301324	Canada	Radish	NextSeq 500	agricultural soil	Sample31484		
+Swine	PRJNA737271	SRR14812339	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA2-Fecal-Piglet3		
+Swine	PRJNA737271	SRR14812340	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA1-Fecal-Piglet3		
+Swine	PRJNA737271	SRR14812341	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA2-Fecal-Piglet2		
+Swine	PRJNA737271	SRR14812342	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA1-Fecal-Piglet2		
+Swine	PRJNA737271	SRR14812343	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA2-Fecal-Piglet2		
+Swine	PRJNA737271	SRR14812344	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA1-Fecal-Piglet2		
+Swine	PRJNA737271	SRR14812345	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA2-Manure5		
+Swine	PRJNA737271	SRR14812346	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA1-Manure5		
+Swine	PRJNA737271	SRR14812347	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA2-Manure5		
+Swine	PRJNA737271	SRR14812348	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA1-Manure5		
+Swine	PRJNA737271	SRR14812349	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA2-Manure4		
+Swine	PRJNA737271	SRR14812350	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA1-Manure4		
+Swine	PRJNA737271	SRR14812351	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA2-Manure4		
+Swine	PRJNA737271	SRR14812352	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA1-Manure4		
+Swine	PRJNA737271	SRR14812353	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA2-Manure3		
+Swine	PRJNA737271	SRR14812354	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA1-Manure3		
+Swine	PRJNA737271	SRR14812355	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA2-Fecal-Piglet1		
+Swine	PRJNA737271	SRR14812356	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA2-Manure3		
+Swine	PRJNA737271	SRR14812357	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA1-Manure3		
+Swine	PRJNA737271	SRR14812358	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA2-Manure2		
+Swine	PRJNA737271	SRR14812359	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA1-Manure2		
+Swine	PRJNA737271	SRR14812360	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA2-Manure2		
+Swine	PRJNA737271	SRR14812361	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA1-Manure2		
+Swine	PRJNA737271	SRR14812362	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA2-Manure1		
+Swine	PRJNA737271	SRR14812363	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	RWA1-Manure1		
+Swine	PRJNA737271	SRR14812364	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA2-Manure1		
+Swine	PRJNA737271	SRR14812365	UNIVERSITY OF SASKATCHEWAN	manure metagenome	Illumina HiSeq 4000	in barn manure	nonRWA1-Manure1		
+Swine	PRJNA737271	SRR14812366	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA1-Fecal-Piglet1		
+Swine	PRJNA737271	SRR14812367	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA2-Fecal-Piglet5		
+Swine	PRJNA737271	SRR14812368	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA1-Fecal-Piglet5		
+Swine	PRJNA737271	SRR14812369	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA2-Fecal-Piglet5		
+Swine	PRJNA737271	SRR14812370	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA1-Fecal-Piglet5		
+Swine	PRJNA737271	SRR14812371	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA2-Fecal-Piglet4		
+Swine	PRJNA737271	SRR14812372	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA1-Fecal-Piglet4		
+Swine	PRJNA737271	SRR14812373	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA2-Fecal-Piglet4		
+Swine	PRJNA737271	SRR14812374	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA1-Fecal-Piglet4		
+Swine	PRJNA737271	SRR14812375	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA2-Fecal-Piglet3		
+Swine	PRJNA737271	SRR14812376	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	RWA1-Fecal-Piglet3		
+Swine	PRJNA737271	SRR14812377	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA2-Fecal-Piglet1		
+Swine	PRJNA737271	SRR14812378	UNIVERSITY OF SASKATCHEWAN	pig gut metagenome	Illumina HiSeq 4000	Sus scrofa	nonRWA1-Fecal-Piglet1		
+Human	PRJNA786578	SRR17218226	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	14_0003		
+Human	PRJNA786578	SRR17218233	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	14_0008		
+Human	PRJNA786578	SRR17218225	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	14_0007		
+Human	PRJNA786578	SRR17218227	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	14_0005		
+Human	PRJNA786578	SRR17218232	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	14_0002		
+Human	PRJNA786578	SRR17218229	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	14_0004		
+Human	PRJNA786578	SRR17218228	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0002		
+Human	PRJNA786578	SRR17156933	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0051		
+Human	PRJNA786578	SRR17156932	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0036		
+Human	PRJNA786578	SRR17233270	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	18_0003		
+Human	PRJNA786578	SRR17218231	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	14_0001		
+Human	PRJNA786578	SRR17282499	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0074		
+Human	PRJNA786578	SRR17233274	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	18_0004		
+Human	PRJNA786578	SRR17156934	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0155		
+Human	PRJNA786578	SRR17298977	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0053		Sample already processed by Gia Ly (2026)
+Human	PRJNA786578	SRR17298983	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0056		Sample already processed by Gia Ly (2026)
+Human	PRJNA786578	SRR17262935	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0033		
+Human	PRJNA786578	SRR17282494	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0073		
+Human	PRJNA786578	SRR17262943	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0035		
+Human	PRJNA786578	SRR17289490	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0093		
+Human	PRJNA786578	SRR17282492	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0075		
+Human	PRJNA786578	SRR17289475	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0098		
+Human	PRJNA786578	SRR17297588	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0139		
+Human	PRJNA786578	SRR17298988	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0057		
+Human	PRJNA786578	SRR17233279	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	18_0001		
+Human	PRJNA786578	SRR17248013	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0151		
+Human	PRJNA786578	SRR17231312	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0027		
+Human	PRJNA786578	SRR17233263	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	17_0036		
+Human	PRJNA786578	SRR17233268	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	17_0026		
+Human	PRJNA786578	SRR17297600	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0150		Sample already processed by Gia Ly (2026)
+Human	PRJNA786578	SRR17233273	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	18_0008		
+Human	PRJNA786578	SRR17248016	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0154		
+Human	PRJNA786578	SRR17278637	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0038		
+Human	PRJNA786578	SRR17238241	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0018		
+Human	PRJNA786578	SRR17231401	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	17_0023		
+Human	PRJNA786578	SRR17238485	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	17_0024		
+Human	PRJNA786578	SRR17222339	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0083		
+Human	PRJNA786578	SRR17238243	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0004		
+Human	PRJNA786578	SRR17248007	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0156		
+Human	PRJNA786578	SRR17222340	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0070		
+Human	PRJNA786578	SRR17278638	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0046		
+Human	PRJNA786578	SRR17238237	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0007		
+Human	PRJNA786578	SRR17233262	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	17_0035		
+Human	PRJNA786578	SRR17262948	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0032		
+Human	PRJNA786578	SRR17233282	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	18_0006		
+Human	PRJNA786578	SRR17231400	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	17_0020		
+Human	PRJNA786578	SRR17238491	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	17_0020		
+Human	PRJNA786578	SRR17231317	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0031		
+Human	PRJNA786578	SRR17222345	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0082		
+Human	PRJNA786578	SRR17231307	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0019		
+Human	PRJNA786578	SRR17170686	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	17_0008		
+Human	PRJNA786578	SRR17262947	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0028		
+Human	PRJNA786578	SRR17231310	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0029		
+Human	PRJNA786578	SRR17262942	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0031		
+Human	PRJNA786578	SRR17230290	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0053		
+Human	PRJNA786578	SRR17238229	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0008		
+Human	PRJNA786578	SRR17230297	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0066		
+Human	PRJNA786578	SRR17222358	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0071		
+Human	PRJNA786578	SRR17262944	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	19_0030		
+Human	PRJNA786578	SRR17230286	Canada: Winnipeg	Homo sapiens	Illumina MiSeq	feces	15_0059		
+leachate	PRJNA404447	SRR6484323				Leachate well 138R metaG	Leachate well 138R metaG	Leachate well 162 metaG	
+leachate	PRJNA404445	SRR6484325				Leachate well 162 metaG	Leachate well 162 metaG	Leachate well 64-88 metaG	
+leachate	PRJNA404446	SRR6484787				Leachate well 64-88 metaG	Leachate well 64-88 metaG	methane capture system biofilm BF2	
+leachate	PRJNA1003442	SRR25572340				methane capture system biofilm BF2	methane capture system biofilm BF2	methane capture system biofilm BF4	
+leachate	PRJNA1003442	SRR25572339				methane capture system biofilm BF4	methane capture system biofilm BF4	Municipal landfill leachate well 137-91	
+leachate	PRJNA518428	SRR8542065				Municipal landfill leachate well 137-91	Municipal landfill leachate well 137-91	Municipal landfill leachate well 138R	
+leachate	PRJNA502703	SRR8449813				Municipal landfill leachate well 138R	Municipal landfill leachate well 138R	Municipal landfill leachate well 296A	
+leachate	PRJNA502702	SRR8449812				Municipal landfill leachate well 296A	Municipal landfill leachate well 296A	Municipal landfill methane capture system biofilm	
+leachate	PRJNA502705	SRR8449815				Municipal landfill methane capture system biofilm	Municipal landfill methane capture system biofilm	Municipal landfill Pumphouse #1	
+leachate	PRJNA502706	SRR8449827				Municipal landfill Pumphouse #1	Municipal landfill Pumphouse #1	Municipal landfill Pumphouse #3	
+leachate	PRJNA502704	SRR8449814				Municipal landfill Pumphouse #3	Municipal landfill Pumphouse #3	Pumphouse #3 metaG	
+leachate	PRJNA404442	SRR6485349				Pumphouse #3 metaG	Pumphouse #3 metaG	Southern Ontario landfill leachate well 1	
+leachate	PRJNA822698	SRR18595299				Southern Ontario landfill leachate well 1	Southern Ontario landfill leachate well 1	Southern Ontario landfill leachate well 3	
+leachate	PRJNA822698	SRR18595300				Southern Ontario landfill leachate well 3	Southern Ontario landfill leachate well 3		
