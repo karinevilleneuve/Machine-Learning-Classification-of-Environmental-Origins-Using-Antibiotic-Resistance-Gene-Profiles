@@ -1,0 +1,37 @@
+#!/bin/bash
+#SBATCH --job-name=subsample_swine
+#SBATCH --time=12:00:00
+#SBATCH --cpus-per-task=2
+#SBATCH --mem=32G
+
+set -euo pipefail    # stop on errors, unset variables, and failures inside pipes
+
+INPUT_DIR=~/scratch/FASTQ_trimmed
+OUTPUT_DIR=~/scratch/FASTQ_subsampled
+TARGET_DEPTH=30000000
+
+mkdir -p "$OUTPUT_DIR"
+module load seqtk
+
+for FASTQ in "$INPUT_DIR"/*_trimmed.fastq.gz; do
+    SAMPLE=$(basename "$FASTQ" _trimmed.fastq.gz)
+    OUT="$OUTPUT_DIR/${SAMPLE}_subsample.fastq.gz"
+
+    # Skip samples that are already done
+    if [[ -s "$OUT" ]]; then
+        echo "$SAMPLE: already done, skipping"
+        continue
+    fi
+
+    N_READS=$(( $(zcat "$FASTQ" | wc -l) / 4 ))
+
+    if (( N_READS <= TARGET_DEPTH )); then
+        cp "$FASTQ" "$OUT"
+        continue
+    fi
+
+    seqtk sample -s12 "$FASTQ" "$TARGET_DEPTH" \
+	| tee >(pigz > "$OUT") \ 
+	| seqtk seq -a - > "$OUTPUT_DIR/${SAMPLE}.fasta"
+
+done
