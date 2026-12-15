@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=subsample_swine
+#SBATCH --job-name=subsample
 #SBATCH --time=12:00:00
 #SBATCH --cpus-per-task=2
 #SBATCH --mem=32G

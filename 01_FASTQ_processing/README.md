@@ -2,13 +2,23 @@
 
 **01\_run\_fastp.sh**
 
-Script used to trim all reads to 100 base pairs using fastp
+Script used to trim all reads to 100 base pairs using \[fastp](https://github.com/opengene/fastp)
+
+
 
 **02\_summarse\_fastp\_output.py**
 
-Python script used to summarise into a single csv the details from each fastp output (Sample, Reads before trimming, Reads after trimming, Reads kept (%), Reads lost)
+Python script used to summarise each json file produced by fastp into a single comma-seperated-value file (csv) containning the following header : 
+
+* Sample ID
+* Reads before trimming
+* Reads after trimming
+* Reads kept (%)
+* Reads lost
+
+
 
 **03\_run\_seqtk.sh**
 
-Script used to subsample every FASTQ and generate FASTA file
+Script used to subsample every FASTQ to 30 million reads and generate FASTA file required by DeepARG 
 
