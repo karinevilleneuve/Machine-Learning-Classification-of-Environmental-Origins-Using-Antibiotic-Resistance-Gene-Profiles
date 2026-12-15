@@ -8,9 +8,11 @@ set -euo pipefail    # stop on errors, unset variables, and failures inside pipe
 
 INPUT_DIR=~/scratch/FASTQ_trimmed
 OUTPUT_DIR=~/scratch/FASTQ_subsampled
+OUTPUT_DIF_FASTA=~/scratch/FASTA
 TARGET_DEPTH=30000000
 
 mkdir -p "$OUTPUT_DIR"
+mkdir -p "$OUTPUT_DIF_FASTA"
 module load seqtk
 
 for FASTQ in "$INPUT_DIR"/*_trimmed.fastq.gz; do
@@ -32,6 +34,6 @@ for FASTQ in "$INPUT_DIR"/*_trimmed.fastq.gz; do
 
     seqtk sample -s12 "$FASTQ" "$TARGET_DEPTH" \
 	| tee >(pigz > "$OUT") \ 
-	| seqtk seq -a - > "$OUTPUT_DIR/${SAMPLE}.fasta"
+	| seqtk seq -a - > "$OUTPUT_DIF_FASTA/${SAMPLE}.fasta"
 
 done
