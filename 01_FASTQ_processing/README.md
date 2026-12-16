@@ -1,8 +1,8 @@
 # Content of this directory
 
-**(01\_run\_fastp.sh)\[https://github.com/karinevilleneuve/Machine-Learning-Classification-of-Environmental-Origins-Using-Antibiotic-Resistance-Gene-Profiles/blob/main/01\_FASTQ\_processing/01\_run\_fastp.sh]**
+**\[01\_run\_fastp.sh](https://github.com/karinevilleneuve/Machine-Learning-Classification-of-Environmental-Origins-Using-Antibiotic-Resistance-Gene-Profiles/blob/main/01\_FASTQ\_processing/01\_run\_fastp.sh)**
 
-Script used to trim all reads to 100 base pairs using (fastp)\[https://github.com/opengene/fastp]
+Script used to trim all reads to 100 base pairs using \[fastp](https://github.com/opengene/fastp)
 
 
 
