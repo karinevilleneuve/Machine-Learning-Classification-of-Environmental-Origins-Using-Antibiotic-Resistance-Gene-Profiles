@@ -1,9 +1,11 @@
 #!/bin/bash
 
+##################################################### 𐦍
 # Set input and output directories
 INPUT_DIR=~/shared/FASTQ
 OUTPUT_DIR=~/shared/FASTQ_trimmed
 mkdir $OUTPUT_DIR
+##################################################### 𐦍
 
 # Loop through all single-end files
 

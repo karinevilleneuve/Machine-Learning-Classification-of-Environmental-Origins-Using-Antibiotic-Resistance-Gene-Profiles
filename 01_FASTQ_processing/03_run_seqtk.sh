@@ -4,12 +4,13 @@
 #SBATCH --cpus-per-task=2
 #SBATCH --mem=32G
 
+##################################################### 𐦍
 set -euo pipefail    # stop on errors, unset variables, and failures inside pipes
-
 INPUT_DIR=~/scratch/FASTQ_trimmed
 OUTPUT_DIR=~/scratch/FASTQ_subsampled
 OUTPUT_DIF_FASTA=~/scratch/FASTA
 TARGET_DEPTH=30000000
+##################################################### 𐦍
 
 mkdir -p "$OUTPUT_DIR"
 mkdir -p "$OUTPUT_DIF_FASTA"

@@ -3,8 +3,16 @@ import glob
 import os
 import pandas as pd
 
+# ----------------------------------------------------------------------------
+# 1. LOAD DATA 𐦍
+# ----------------------------------------------------------------------------
+
 folder = '~/shared/FASTQ_trimmed'
 json_files = sorted(glob.glob(os.path.join(folder, '*_report.json')))
+
+# ----------------------------------------------------------------------------
+# 2. PARSE JSON
+# ----------------------------------------------------------------------------
 
 rows = []
 
@@ -26,6 +34,10 @@ df = pd.DataFrame(rows).sort_values(by='Sample')
 
 df['reads_kept_%'] = (df['Reads after trimming'] / df['Reads before trimming'] * 100).round(2)
 df['reads_lost'] = df['Reads before trimming'] - df['Reads after trimming']
+
+# ----------------------------------------------------------------------------
+# 3. SUMMARY TABLE
+# ----------------------------------------------------------------------------
 
 df.to_csv('~/shared/fastp_json_summary.csv', index=False)
 print(f"Processed {len(df)} samples")

@@ -12,7 +12,9 @@
 #SBATCH --time=02:00:00
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
-#SBATCH --output=logs/%x_%A_%a.out
+#SBATCH --output=logs/
+
+##################################################### 𐦍
 
 module load StdEnv/2023 python/3.11 gcc diamond bowtie2 samtools
 
