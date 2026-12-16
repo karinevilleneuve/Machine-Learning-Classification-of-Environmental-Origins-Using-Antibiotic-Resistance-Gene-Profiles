@@ -1,13 +1,17 @@
-# Content of this directory 
 
-[SRA_metadata.txt](https://github.com/karinevilleneuve/Machine-Learning-Classification-of-Environmental-Origins-Using-Antibiotic-Resistance-Gene-Profiles/blob/main/00_candidate_metagenomes/SRA_metadata.txt)
+# 00 | Candidate Metagenomes
 
-Extra details about each metagenome downloaded
+This directory contains scripts and files used to identify, retrieve, and prepare additional candidate 
+metagenomes for expanding the existing dataset.
 
-[SRA_to_download_NCBI.txt](https://github.com/karinevilleneuve/Machine-Learning-Classification-of-Environmental-Origins-Using-Antibiotic-Resistance-Gene-Profiles/blob/main/00_candidate_metagenomes/SRA_to_download_NCBI.txt)
+---
 
-List of all the sequence read archive accession to download, used by script [download_SRA.sh](https://github.com/karinevilleneuve/Machine-Learning-Classification-of-Environmental-Origins-Using-Antibiotic-Resistance-Gene-Profiles/blob/main/00_candidate_metagenomes/download_SRA.sh)
+## Directory contents
 
-[download_SRA.sh](https://github.com/karinevilleneuve/Machine-Learning-Classification-of-Environmental-Origins-Using-Antibiotic-Resistance-Gene-Profiles/blob/main/00_candidate_metagenomes/download_SRA.sh)
+| File | Description |
+|:---|:---|
+| [`SRA_metadata.txt`](SRA_metadata.txt) | Metadata and relevant information for each additional candidate metagenome. |
+| [`SRA_to_download_NCBI.txt`](SRA_to_download_NCBI.txt) | List of NCBI Sequence Read Archive (SRA) accession numbers selected for download. |
+| [`download_SRA.sh`](download_SRA.sh) | Bash script used to download FASTQ files, remove reverse reads (R2), and compress the remaining files using gzip. |
 
-Bash script used to download FASTQ, delete reverse read and gzip each FASTQ 
+---
