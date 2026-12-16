@@ -1,0 +1,4 @@
+model,cv_balanced_accuracy_mean,cv_balanced_accuracy_sd,cv_macro_f1_mean,cv_macro_f1_sd,cv_mcc_mean,cv_mcc_sd
+SMOTE,0.991,0.009,0.991,0.008,0.989,0.01
+No SMOTE,0.992,0.006,0.993,0.006,0.992,0.007
+Class weights,0.994,0.008,0.994,0.008,0.992,0.011
