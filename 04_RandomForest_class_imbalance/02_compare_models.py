@@ -17,7 +17,7 @@ from sklearn.model_selection import StratifiedKFold, cross_validate
 from sklearn.metrics import classification_report, f1_score
 from sklearn.metrics import classification_report, f1_score
 
-from arg_setup import load_data, load_split, make_models, safe_save, SEED
+from model_setup import load_data, load_split, make_models, safe_save, SEED
 
 
 # ----------------------------------------------------------------------------
@@ -40,11 +40,11 @@ scoring = {"balanced_accuracy": "balanced_accuracy",
     "macro_f1": "f1_macro",
     "mcc": "matthews_corrcoef"}
 
-cv_results = {}                                 # will hold (mean, sd) for each model
+cv_results = {}
 print("\n" + "=" * 60)
 print("CROSS-VALIDATION (training set only)")
 print("=" * 60)
-for name, model in models.items():              # loop over the dictionary
+for name, model in models.items():
     scores = cross_validate(model, X_train, y_train, cv=cv, scoring=scoring, return_train_score=False)
     cv_results[name] = {
         "balanced_accuracy_mean": scores["test_balanced_accuracy"].mean(),
@@ -56,7 +56,6 @@ for name, model in models.items():              # loop over the dictionary
         "mcc_mean": scores["test_mcc"].mean(),
         "mcc_std": scores["test_mcc"].std()
     }
-#    print(f"{name:32s} mean = {scores.mean():.3f}  (+/- {scores.std():.3f})")
 
 # ----------------------------------------------------------------------------
 # 3. TEST SET RESULTS

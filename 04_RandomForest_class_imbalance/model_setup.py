@@ -22,16 +22,17 @@ from imblearn.over_sampling import SMOTE
 # SETTINGS
 # ----------------------------------------------------------------------------
 ABUNDANCE_FILE = "arg_abundance.csv"     # DeepARG 16S-normalized table
-METADATA_FILE = "metadata.csv"           # Metadata, needs columns "class" and "origin"
-SPLIT_FILE = "train_test_split.csv"      # written by script 1, read by scripts 2 and 3
+METADATA_FILE = "metadata.csv"           # Metadata (needs columns "class" and "origin")
+SPLIT_FILE = "train_test_split.csv"      # Output of script 1, input of for scripts 2 and 3
 TRANSPOSE = False                        # True if ARGs are rows and samples are columns
 
 TRAIN_FRACTION = 0.70                    # 70% training, 30% test
 SPLIT_METHOD = "stratified"              # "stratified" keeps 70/30 inside EVERY origin
-MIN_PREVALENCE = 0.10                    # keep ARGs found in >= 10% of training samples
+#MIN_PREVALENCE = 0.10                   # Uncomment this only if user wants to keep ARGs found in >= 10% of training samples
 SMOTE_NEIGHBORS = 5                      # SMOTE's k; must be smaller than smallest class
-SEED = 12                               # makes random steps repeatable
+SEED = 12                                # makes random steps repeatable
 
+# ----------------------------------------------------------------------------
 # ----------------------------------------------------------------------------
 # SAVING FILES SAFELY
 # ----------------------------------------------------------------------------
@@ -134,18 +135,18 @@ def make_models():
     """Return a dictionary: model name -> pipeline (fresh and untrained each call)."""
     return {
         "SMOTE": Pipeline([
-            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
+#            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
             ("log", Log10Transform()),
             ("smote", SMOTE(k_neighbors=SMOTE_NEIGHBORS, random_state=SEED)),
             ("clf", make_forest()),
         ]),
         "No SMOTE": Pipeline([
-            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
+#            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
             ("log", Log10Transform()),
             ("clf", make_forest()),
         ]),
         "Class weights": Pipeline([
-            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
+#            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
             ("log", Log10Transform()),
             ("clf", make_forest(class_weight="balanced")),
         ]),

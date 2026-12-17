@@ -1,6 +1,7 @@
-# 03 | ARG Classification
+# 04 | ARG Classification
 
-This directory contains scripts for training and evaluating machine-learning models to classify the environmental origins of metagenomes based on antibiotic resistance gene (ARG) subtype abundance profiles.
+This directory contains scripts for training and evaluating machine-learning models to classify the environmental origins of
+metagenomes based on antibiotic resistance gene (ARG) subtype abundance profiles.
 
 ---
 
@@ -64,7 +65,8 @@ Results are saved to `model_comparison.csv` and used to select the best-performi
 
 | Script | Description |
 |:---|:---|
-| **`arg_setup.py`** | Configuration file. The `SETTINGS` section is the only section that needs to be edited to specify input file names, train/test split fraction, filtering thresholds, and other analysis parameters. |
+| **`model_setup.py`** | Configuration file. The `SETTINGS` section is the only section that needs to be edited to specify input file names, train/test split fraction, filtering thresholds, and other analysis parameters. |
 | **`01_split.py`** | Splits the dataset into stratified training and held-out test sets. |
 | **`02_compare_models.py`** | Compares the three approaches for handling class imbalance using Random Forest classifiers and 5-fold cross-validation. Saves performance metrics to `model_comparison.csv`. |
-
+| **`03_best_models.py`** | Runs model selected based on results from `02_compare_models.py` on the held-out test set. 
+| **`04_important_features.py`** | Identifies which features are the most important for predicting the class. 

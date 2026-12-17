@@ -10,7 +10,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 
 # Load setup parameters set by script (setup.py)
-from arg_setup import (load_data, safe_save,
+from model_setup import (load_data, safe_save,
                         TRAIN_FRACTION, SPLIT_METHOD, SPLIT_FILE, SEED)
 
 # ----------------------------------------------------------------------------
@@ -63,4 +63,5 @@ split_table = pd.concat([pd.Series("train", index=train_ids),
                          pd.Series("test", index=test_ids)])
 split_table.name = "set"
 safe_save(split_table, SPLIT_FILE)
-print("\nDone. Next, run 02_compare_models.py")
+print("\nSplitting completed")
+print("\nNext, run 02_compare_models.py to evaluate best method to correct for class imbalance")
