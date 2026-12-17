@@ -9,8 +9,8 @@ Holds everything the three scripts have in common, so you only edit it once:
 
 import time                              # to build a unique file name if a file is locked
 
-import numpy as np                       # maths on grids of numbers
-import pandas as pd                      # data frames (tables)
+import numpy as np                       # maths
+import pandas as pd                      # data frames
 
 from sklearn.base import BaseEstimator, TransformerMixin   # templates for custom pipeline steps
 from sklearn.ensemble import RandomForestClassifier
@@ -28,13 +28,12 @@ TRANSPOSE = False                        # True if ARGs are rows and samples are
 
 TRAIN_FRACTION = 0.70                    # 70% training, 30% test
 SPLIT_METHOD = "stratified"              # "stratified" keeps 70/30 inside EVERY origin
-#MIN_PREVALENCE = 0.10                   # Uncomment this only if user wants to keep ARGs found in >= 10% of training samples
 SMOTE_NEIGHBORS = 5                      # SMOTE's k; must be smaller than smallest class
 SEED = 12                                # makes random steps repeatable
 
+
 # ----------------------------------------------------------------------------
-# ----------------------------------------------------------------------------
-# SAVING FILES SAFELY
+# FUNCTION TO SAVE FILES SAFELY
 # ----------------------------------------------------------------------------
 def safe_save(table, filename, index=True):
     """Save a table to CSV. If the file is locked (e.g. open in Excel),
@@ -49,7 +48,7 @@ def safe_save(table, filename, index=True):
 
 
 # ----------------------------------------------------------------------------
-# LOADING THE DATA
+# FUNCTION FOR LOADING THE DATA
 # ----------------------------------------------------------------------------
 def load_data():
     """Read the abundance table and the metadata, and keep only samples in both."""
@@ -89,26 +88,9 @@ def load_split(df_all, meta):
     print(f"Training samples: {len(train_ids)} | Test samples: {len(test_ids)}")
     return X_train, y_train, X_test, y_test
 
-
 # ----------------------------------------------------------------------------
-# CUSTOM PIPELINE STEPS
-# Each step has .fit() (learn from TRAINING data) and .transform() (apply it).
+# PREPARING THE DATA (LOG10)
 # ----------------------------------------------------------------------------
-class PrevalenceFilter(BaseEstimator, TransformerMixin):
-    """Drop ARGs that are detected in too few training samples."""
-
-    def __init__(self, min_prev=0.10):
-        self.min_prev = min_prev
-
-    def fit(self, X, y=None):
-        X = np.asarray(X)
-        detected = (X > 0).mean(axis=0)        # fraction of samples where each ARG is > 0
-        self.keep_ = detected >= self.min_prev # True/False for each ARG
-        return self
-
-    def transform(self, X):
-        return np.asarray(X)[:, self.keep_]    # keep only the True columns
-
 
 class Log10Transform(BaseEstimator, TransformerMixin):
     """log10(x + pseudocount)
@@ -122,10 +104,10 @@ class Log10Transform(BaseEstimator, TransformerMixin):
     def transform(self, X):
         return np.log10(np.asarray(X, dtype=float) + self.pseudocount_)
 
-
 # ----------------------------------------------------------------------------
 # THE THREE METHODS
 # ----------------------------------------------------------------------------
+
 def make_forest(**kwargs):
     """A random forest with 500 trees. Extra settings are passed straight through."""
     return RandomForestClassifier(n_estimators=500, random_state=SEED, n_jobs=-1, **kwargs)
@@ -135,18 +117,15 @@ def make_models():
     """Return a dictionary: model name -> pipeline (fresh and untrained each call)."""
     return {
         "SMOTE": Pipeline([
-#            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
             ("log", Log10Transform()),
             ("smote", SMOTE(k_neighbors=SMOTE_NEIGHBORS, random_state=SEED)),
             ("clf", make_forest()),
         ]),
         "No SMOTE": Pipeline([
-#            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
             ("log", Log10Transform()),
             ("clf", make_forest()),
         ]),
         "Class weights": Pipeline([
-#            ("filter", PrevalenceFilter(min_prev=MIN_PREVALENCE)),
             ("log", Log10Transform()),
             ("clf", make_forest(class_weight="balanced")),
         ]),

@@ -38,6 +38,7 @@ def stratified_split(meta, train_fraction, seed):
     )
     return list(train_ids), list(test_ids)
 
+# Generate list of sampleID for the training and testing set
 train_ids, test_ids = stratified_split(meta, TRAIN_FRACTION, SEED)
 
 # ----------------------------------------------------------------------------

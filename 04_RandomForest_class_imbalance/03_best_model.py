@@ -66,7 +66,7 @@ safe_save(cm,f"confusion_matrix_test_{BEST_MODEL}.csv" )
 
 disp = ConfusionMatrixDisplay.from_predictions(pred_table["true_class"], pred_table["predicted_class"])
 disp.plot(cmap="Blues")
-plt.show()
+#plt.show()
 
 # ----------------------------------------------------------------------------
 # 3. (OPTIONAL) : ARGS KEPT AFTER PREVALENCE FILTERING
@@ -115,6 +115,7 @@ if RUN_VALIDATION_CHECKS:
     multi_origin_classes = origins_per_class[origins_per_class > 1].index
 
     print("\nLeave-one-origin-out: fraction of held-out samples correctly classified")
+    loo_results = []
     for origin in meta["origin"].unique():
         cls = meta.loc[meta["origin"] == origin, "class"].iloc[0]
         if cls not in multi_origin_classes:
@@ -124,6 +125,16 @@ if RUN_VALIDATION_CHECKS:
         fresh_model = clone(all_models[BEST_MODEL])      # a fresh, untrained copy
         fresh_model.fit(df_all.loc[rest], meta.loc[rest, "class"])
         pred = fresh_model.predict(df_all.loc[held_out])
+        correct = (pred == cls).mean()
+        predictions = pd.Series(pred).value_counts().to_dict()
         print(f"{origin:18s} ({cls:10s}) n={len(held_out):3d}  "
               f"correct = {(pred == cls).mean():.2f}")
         print("   predicted as:", pd.Series(pred).value_counts().to_dict())
+        loo_results.append({
+            "origin": origin,
+            "class": cls,
+            "n_samples": len(held_out),
+            "correct": correct,
+            "predicted_as": str(predictions)
+    })
+safe_save(pd.DataFrame(loo_results).fillna(0),f"leave_one_origin_out{BEST_MODEL}.csv", index=False)
