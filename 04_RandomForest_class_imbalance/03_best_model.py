@@ -66,17 +66,10 @@ safe_save(cm,f"confusion_matrix_test_{BEST_MODEL}.csv" )
 
 disp = ConfusionMatrixDisplay.from_predictions(pred_table["true_class"], pred_table["predicted_class"])
 disp.plot(cmap="Blues")
-#plt.show()
+plt.show()
 
 # ----------------------------------------------------------------------------
-# 3. (OPTIONAL) : ARGS KEPT AFTER PREVALENCE FILTERING
-# ----------------------------------------------------------------------------
-# keep_mask = model.named_steps["filter"].keep_    # True/False per ARG from the prevalence filter
-# kept_args = X_train.columns[keep_mask]           # names of the ARGs that were kept
-# print(f"\nARGs kept after prevalence filter: {len(kept_args)} of {X_train.shape[1]}")
-
-# ----------------------------------------------------------------------------
-# 4. OPTIONAL: SAVE THE SMOTE-BALANCED TRAINING DATA
+# OPTIONAL: SAVE THE SMOTE-BALANCED TRAINING DATA
 # ----------------------------------------------------------------------------
 if SAVE_BALANCED:
     if "smote" not in model.named_steps:
@@ -97,7 +90,7 @@ if SAVE_BALANCED:
 
 
 # ----------------------------------------------------------------------------
-# 5. OPTIONAL: VALIDATION CHECKS
+# OPTIONAL: VALIDATION CHECKS
 # These test whether the high score is real or an artifact.
 # ----------------------------------------------------------------------------
 if RUN_VALIDATION_CHECKS:

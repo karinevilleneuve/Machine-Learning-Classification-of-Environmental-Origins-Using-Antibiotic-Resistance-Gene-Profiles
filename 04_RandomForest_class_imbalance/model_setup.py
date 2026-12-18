@@ -1,10 +1,6 @@
 """
 =============================================================
-Holds everything the three scripts have in common, so you only edit it once:
-  - the SETTINGS (file names, split fraction, filter threshold, ...)
-  - a function that loads your data
-  - the custom pipeline steps (prevalence filter, log transform)
-  - the three models that get compared
+Declares variables used by the other scripts. Edit the following :
 """
 
 import time                              # to build a unique file name if a file is locked
@@ -19,7 +15,7 @@ from imblearn.over_sampling import SMOTE
 
 
 # ----------------------------------------------------------------------------
-# SETTINGS
+# SETTINGS (edit the following)
 # ----------------------------------------------------------------------------
 ABUNDANCE_FILE = "arg_abundance.csv"     # DeepARG 16S-normalized table
 METADATA_FILE = "metadata.csv"           # Metadata (needs columns "class" and "origin")
@@ -30,7 +26,6 @@ TRAIN_FRACTION = 0.70                    # 70% training, 30% test
 SPLIT_METHOD = "stratified"              # "stratified" keeps 70/30 inside EVERY origin
 SMOTE_NEIGHBORS = 5                      # SMOTE's k; must be smaller than smallest class
 SEED = 12                                # makes random steps repeatable
-
 
 # ----------------------------------------------------------------------------
 # FUNCTION TO SAVE FILES SAFELY
